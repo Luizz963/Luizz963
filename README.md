@@ -29,16 +29,17 @@ Genomic surveillance of bacterial resistance
 - Machine learning pipeline that combines resistance-gene detection (AMRFinderPlus) with an XGBoost model on genomic k-mers (sourmash), producing aggregated outbreak alerts per hospital unit.
 - Validated on more than **8,000 bacterial genomes** from NCBI, with experiment tracking in MLflow.
 
-### Chat Zap
+### Arachat
 
-WhatsApp desktop app with a built-in assistant · [View on GitHub ↗](https://github.com/Luizz963/zap-service)
+Messaging app with an AI agent that asks before it acts · [Live demo ↗](https://luizz963.github.io/Arachat/) · [View on GitHub ↗](https://github.com/Luizz963/Arachat)
 
-`TypeScript` `React` `Node.js` `Socket.IO` `whatsapp-web.js` `Vite`
+`TypeScript` `React` `Node.js` `Socket.IO` `Vite` `LLM tool calling`
 
-- Web app for WhatsApp with an assistant that understands commands in plain Portuguese, like *"manda oi pra Ana"*, and always asks for confirmation before anything is sent or deleted.
-- Local command parser that works offline, with formal and informal verb forms and names with or without accents. An optional AI model (Gemini, any OpenAI-compatible endpoint or local Ollama) handles what it doesn't understand.
-- Media, polls, reactions, groups, status, chat export and bulk sending with name placeholders.
-- Fake mode with invented chats for safe testing, and automated tests on GitHub Actions on every push.
+- Real-time messaging app (chats, groups, polls, reactions, media, status) with an assistant that understands plain English and Portuguese, like *"send hi to Ana"*, and always asks for confirmation before anything is sent or deleted.
+- AI agent with tool calling (Gemini, Ollama or any OpenAI-compatible API): it reads the chats it needs, plans several steps and shows the whole plan in one confirmation. Tools that read run right away; changes only happen after you confirm.
+- Evaluated on 103 requests in two languages: the agent got **97%** right, against **52%** for the rule-based parser, which stays as an offline fallback.
+- Smart replies, scheduled messages, phone layout and two languages, with 125 automated tests on GitHub Actions.
+- The live demo runs the server code inside the browser on GitHub Pages. Visitors can turn on the AI with their own key, which stays in their browser tab.
 
 <sub><a href="#menu">↑ back to menu</a></sub>
 
